@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TURFOMANIA : actualités, résultats et informations sur les courses hippiques.">
+  <title>TURFOMANIA | Actualités hippiques</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6fa;
+      color: #18243a;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #102849;
+      color: white;
+      padding: 20px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: 900;
+      color: #f5c542;
+      letter-spacing: 2px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #f5c542;
+    }
+
+    .hero {
+      min-height: 380px;
+      background:
+        linear-gradient(90deg, rgba(8,24,47,.94), rgba(8,24,47,.35)),
+        url("https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=1600");
+      background-position: center;
+      background-size: cover;
+      display: flex;
+      align-items: center;
+      padding: 55px 8%;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 600px;
+    }
+
+    .hero h1 {
+      font-size: clamp(35px, 6vw, 58px);
+      line-height: 1.1;
+      margin-bottom: 18px;
+    }
+
+    .gold {
+      color: #f5c542;
+    }
+
+    .hero p {
+      font-size: 17px;
+      margin-bottom: 25px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #f5c542;
+      color: #102849;
+      padding: 12px 23px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    main {
+      padding: 45px 7%;
+    }
+
+    .section-title {
+      font-size: 27px;
+      margin-bottom: 10px;
+      color: #102849;
+    }
+
+    .intro {
+      color: #657086;
+      margin-bottom: 25px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 23px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,.06);
+    }
+
+    .card .symbol {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      color: #102849;
+      margin-bottom: 9px;
+    }
+
+    .card p {
+      color: #657086;
+      font-size: 14px;
+    }
+
+    .info {
+      background: #102849;
+      color: white;
+      border-radius: 12px;
+      padding: 30px;
+      margin-top: 40px;
+    }
+
+    .info h2 {
+      color: #f5c542;
+      margin-bottom: 12px;
+    }
+
+    footer {
+      background: #091a30;
+      color: white;
+      text-align: center;
+      padding: 30px 15px;
+      font-size: 13px;
+    }
+
+    footer p {
+      margin: 6px 0;
+    }
+
+    @media(max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      .hero {
+        min-height: 340px;
+        padding: 35px 6%;
+      }
+
+      main {
+        padding: 35px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">TURFOMANIA</div>
+
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#actualites">Actualités</a>
+      <a href="#resultats">Résultats</a>
+      <a href="#statistiques">Statistiques</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="accueil">
+    <div class="hero-content">
+      <h1>Bienvenue dans l'univers <span class="gold">TURFOMANIA</span></h1>
+
+      <p>
+        Toute l'actualité des courses hippiques,
+        les résultats et les informations sportives
+        réunis sur une seule plateforme.
+      </p>
+
+      <a href="#actualites" class="button">
+        Découvrir nos actualités
+      </a>
+    </div>
+  </section>
+
+  <main>
+
+    <section id="actualites">
+      <h2 class="section-title">Nos rubriques</h2>
+      <p class="intro">
+        Découvrez les différentes rubriques de TURFOMANIA.
+      </p>
+
+      <div class="cards">
+
+        <article class="card">
+          <div class="symbol">📰</div>
+          <h3>Actualités hippiques</h3>
+          <p>
+            Retrouvez des informations et des articles
+            consacrés à l'univers des courses hippiques.
+          </p>
+        </article>
+
+        <article class="card" id="resultats">
+          <div class="symbol">🏆</div>
+          <h3>Résultats</h3>
+          <p>
+            Consultez les résultats officiels des
+            compétitions après leur publication.
+          </p>
+        </article>
+
+        <article class="card" id="statistiques">
+          <div class="symbol">📊</div>
+          <h3>Statistiques</h3>
+          <p>
+            Explorez les données historiques et les
+            performances sportives documentées.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="symbol">📚</div>
+          <h3>Guides pédagogiques</h3>
+          <p>
+            Apprenez à comprendre les courses,
+            leur vocabulaire et leur fonctionnement.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="info">
+      <h2>À propos de TURFOMANIA</h2>
+      <p>
+        TURFOMANIA est une plateforme indépendante
+        consacrée à l'information et à la culture hippiques.
+        Notre objectif est de rendre les informations
+        sportives accessibles à tous.
+      </p>
+    </section>
+
+  </main>
+
+  <footer id="contact">
+    <p><strong class="gold">TURFOMANIA</strong></p>
+    <p>L'univers des courses hippiques.</p>
+    <p>Contact : à compléter</p>
+    <p>© 2026 TURFOMANIA - Tous droits réservés.</p>
+    <p>Plateforme informative. Aucun service de paris proposé.</p>
+  </footer>
+
+</body>
+</html>
